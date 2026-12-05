@@ -87,10 +87,12 @@ section.alt { background: var(--red-soft); }
 #actions { border-block: 1px solid #e6cfd6; }
 #actions h2 { color: var(--red-dark); }
 .list { list-style-type: disc; padding-left: 1.45rem; margin: .75rem 0 1.5rem; max-width: 78ch; }
+ol.list { list-style-type: decimal; }
 .list li { padding: .22rem 0; margin: .55rem 0; }
 li::marker { color: var(--deep-red); }
-#actions .list { list-style: none; padding: 0; max-width: none; display: grid; gap: .85rem; }
+#actions .list { list-style: decimal inside; padding: 0; max-width: none; display: grid; gap: .85rem; }
 #actions .list li { background: #fff; padding: 1.1rem 1.3rem; border: 1px solid #e5d8dc; border-radius: 10px; margin: 0; }
+#actions .list li::marker { color: var(--deep-red); font-weight: 750; }
 #actions .list li:first-child { border-left: 5px solid var(--deep-red); font-weight: 700; }
 #speed { background: white; }
 
